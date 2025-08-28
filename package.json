@@ -1,0 +1,16 @@
+{
+  "name": "blue-lock-server",
+  "version": "1.0.0",
+  "description": "Game server for Blue Lock Rivals",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
